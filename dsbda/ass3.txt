@@ -1,0 +1,17 @@
+import pandas as pd
+import numpy as np
+
+df=pd.read_csv("iris.csv")
+
+df
+
+df.describe()
+
+df["SepalLengthCm"].describe()
+
+
+df["SepalWidthCm"].describe()
+
+df.groupby("Species").describe()
+
+df.groupby("Species").describe().sum()
